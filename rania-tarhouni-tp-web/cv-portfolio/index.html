@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV - Rania Tarhouni</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <nav aria-label="Navigation principale">
+        <a href="#presentation">Présentation</a>
+        <a href="#formation">Formation</a>
+        <a href="#competences">Compétences</a>
+        <a href="#projets">Projets</a>
+        <a href="#contact">Contact</a>
+        <button type="button" id="btn-theme">Mode sombre</button>
+    </nav>
+
+    <header id="presentation">
+        <img src="images/photo.jpg" alt="Photo de profil de Rania Tarhouni" width="160" height="160">
+        <div>
+            <h1>Rania Tarhouni</h1>
+            <p>Étudiante en L2 BI à l'ESEN Manouba</p>
+            <p>Je m'intéresse à l'analyse de données, à l'intelligence artificielle (IA) et au développement web.</p>
+        </div>
+    </header>
+
+    <main>
+        <section id="formation">
+            <h2>Formation</h2>
+            <article>
+                <h3>Licence en Business Computing - L2 BI</h3>
+                <p>ESEN Manouba - depuis 2025</p>
+            </article>
+            <article>
+                <h3>Baccalauréat Informatique</h3>
+                <p>Lycée Hammam Lif - 2025</p>
+            </article>
+        </section>
+
+        <section id="competences">
+            <h2>Compétences</h2>
+            <p>Niveaux indicatifs, à ajuster.</p>
+            <ul id="liste-competences"></ul>
+        </section>
+
+        <section id="projets">
+            <h2>Projets</h2>
+            <div class="grille">
+                <article>
+                    <h3><a href="../restaurant/index.html">Site de restaurant</a></h3>
+                    <p>Site vitrine responsive avec réservation.</p>
+                </article>
+                <article>
+                    <h3><a href="../todo-list/index.html">To-Do List</a></h3>
+                    <p>Gestion de tâches avec sauvegarde locale.</p>
+                </article>
+                <article>
+                    <h3><a href="../convertisseur/index.html">Convertisseur</a></h3>
+                    <p>Conversion d'unités et de devises.</p>
+                </article>
+                <article>
+                    <h3><a href="../pierre-feuille-ciseaux/index.html">Jeu</a></h3>
+                    <p>Pierre, feuille, ciseaux contre l'ordinateur.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Contact</h2>
+            <form id="form-contact" novalidate>
+                <label for="nom">Nom</label>
+                <input type="text" id="nom" name="nom" autocomplete="name">
+
+                <label for="email">E-mail</label>
+                <input type="email" id="email" name="email" autocomplete="email">
+
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5"></textarea>
+
+                <button type="submit">Envoyer</button>
+                <p id="retour" role="status"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="annee"></span> Rania Tarhouni</p>
+    </footer>
+
+    <button type="button" id="btn-haut" class="cache">Haut de page</button>
+</body>
+</html>

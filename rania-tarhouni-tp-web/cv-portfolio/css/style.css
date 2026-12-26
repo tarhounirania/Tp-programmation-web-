@@ -1,0 +1,165 @@
+/* Couleurs du thème clair */
+:root {
+    --fond: #f4f5fb;
+    --carte: #ffffff;
+    --texte: #1f2340;
+    --accent: #3b2f8f;
+    --sur-accent: #ffffff;
+}
+
+/* Le mode sombre ne change que les variables */
+body.sombre {
+    --fond: #14162a;
+    --carte: #20233f;
+    --texte: #eceefc;
+    --accent: #b4a9ff;
+    --sur-accent: #14162a;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 8rem;
+}
+
+body {
+    margin: 0;
+    font-family: system-ui, sans-serif;
+    line-height: 1.6;
+    background: var(--fond);
+    color: var(--texte);
+}
+
+a {
+    color: var(--accent);
+}
+
+nav {
+    position: sticky;
+    top: 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 0.3rem 1rem;
+    padding: 0.8rem;
+    background: var(--carte);
+}
+
+button {
+    padding: 0.6rem 1.2rem;
+    border: none;
+    border-radius: 0.4rem;
+    background: var(--accent);
+    color: var(--sur-accent);
+    font: inherit;
+    cursor: pointer;
+}
+
+header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+    padding: 2rem 1rem;
+    text-align: center;
+}
+
+header img {
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+main {
+    max-width: 60rem;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+section {
+    margin-bottom: 2.5rem;
+}
+
+article,
+form {
+    padding: 1rem 1.2rem;
+    border-radius: 0.6rem;
+    background: var(--carte);
+}
+
+article {
+    margin-bottom: 1rem;
+}
+
+.grille {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+    gap: 1rem;
+}
+
+#liste-competences {
+    padding: 0;
+    list-style: none;
+}
+
+.piste {
+    height: 0.7rem;
+    border-radius: 1rem;
+    background: var(--carte);
+    overflow: hidden;
+}
+
+/* La largeur passe de 0 à sa valeur : c'est l'animation */
+.niveau {
+    display: block;
+    width: 0;
+    height: 100%;
+    background: var(--accent);
+    transition: width 1.2s ease;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+input,
+textarea {
+    padding: 0.6rem;
+    border: 1px solid #777a99;
+    border-radius: 0.4rem;
+    background: var(--fond);
+    color: var(--texte);
+    font: inherit;
+}
+
+.invalide {
+    border: 2px solid #d33b3b;
+}
+
+footer {
+    padding: 1rem;
+    text-align: center;
+}
+
+#btn-haut {
+    position: fixed;
+    right: 1rem;
+    bottom: 1rem;
+}
+
+#btn-haut.cache {
+    display: none;
+}
+
+@media (min-width: 48rem) {
+    header {
+        flex-direction: row;
+        justify-content: center;
+        text-align: left;
+    }
+}

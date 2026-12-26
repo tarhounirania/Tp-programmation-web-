@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dar Rouri - Cuisine tunisienne</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <header>
+        <a class="logo" href="#accueil">Dar Rouri</a>
+        <button type="button" id="btn-menu" aria-expanded="false" aria-controls="menu">&#9776; Menu</button>
+        <nav id="menu" aria-label="Navigation principale">
+            <a href="#accueil">Accueil</a>
+            <a href="#carte">La carte</a>
+            <a href="#apropos">À propos</a>
+            <a href="#reservation">Réservation</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="accueil">
+            <h1>La cuisine tunisienne, comme à la maison</h1>
+            <p>Produits frais et recettes de famille, au cœur de Tunis.</p>
+            <a class="bouton" href="#reservation">Réserver une table</a>
+        </section>
+
+        <section id="carte">
+            <h2>La carte</h2>
+            <div id="filtres">
+                <button type="button" data-categorie="tout" class="actif">Tout</button>
+                <button type="button" data-categorie="entrée">Entrées</button>
+                <button type="button" data-categorie="plat">Plats</button>
+                <button type="button" data-categorie="dessert">Desserts</button>
+            </div>
+            <div id="grille"></div>
+        </section>
+
+        <section id="apropos">
+            <h2>À propos</h2>
+            <p>Dar Rouri est un restaurant imaginaire qui met à l'honneur les saveurs tunisiennes : harissa artisanale, huile d'olive locale et pâtisseries maison.</p>
+        </section>
+
+        <section id="reservation">
+            <h2>Réservation</h2>
+            <form id="form-reservation" novalidate>
+                <label for="nom">Nom</label>
+                <input type="text" id="nom" autocomplete="name">
+
+                <label for="date">Date</label>
+                <input type="date" id="date">
+
+                <label for="personnes">Nombre de personnes (1 à 12)</label>
+                <input type="number" id="personnes" min="1" max="12" step="1">
+
+                <button type="submit">Réserver</button>
+                <p id="retour" role="status"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <section>
+            <h2>Horaires</h2>
+            <p>Mardi à dimanche : 12h - 23h<br>Fermé le lundi</p>
+        </section>
+        <section>
+            <h2>Coordonnées</h2>
+            <address>12 rue des Rouris Tunis <br>contact@dar-rouri.example</address>
+        </section>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Convertisseur d'unités et de devises</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <main>
+        <header>
+            <h1>Convertisseur</h1>
+        </header>
+
+        <form id="convertisseur">
+            <label for="categorie">Catégorie</label>
+            <select id="categorie"></select>
+
+            <label for="valeur">Valeur à convertir</label>
+            <input type="text" id="valeur" inputmode="decimal" autocomplete="off">
+
+            <div class="unites">
+                <div>
+                    <label for="depart">De</label>
+                    <select id="depart"></select>
+                </div>
+                <button type="button" id="btn-inverser" aria-label="Inverser les unités">&#8644;</button>
+                <div>
+                    <label for="arrivee">Vers</label>
+                    <select id="arrivee"></select>
+                </div>
+            </div>
+
+            <output id="resultat" for="valeur depart arrivee"></output>
+        </form>
+
+        <p class="note">Taux de change fictifs, donnés à titre d'exemple.</p>
+    </main>
+</body>
+</html>

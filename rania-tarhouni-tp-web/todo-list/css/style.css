@@ -1,0 +1,101 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 1rem;
+    font-family: system-ui, sans-serif;
+    background: #eef6f4;
+    color: #12302b;
+}
+
+main {
+    max-width: 36rem;
+    margin: 0 auto;
+    padding: 1.2rem;
+    border-radius: 0.8rem;
+    background: #ffffff;
+}
+
+h1 {
+    text-align: center;
+}
+
+.ligne {
+    display: flex;
+    gap: 0.5rem;
+    margin-top: 0.3rem;
+}
+
+input[type="text"] {
+    flex: 1;
+    min-width: 0;
+    padding: 0.6rem;
+    border: 1px solid #5d7a74;
+    border-radius: 0.4rem;
+    font: inherit;
+}
+
+button {
+    padding: 0.5rem 0.8rem;
+    border: 1px solid #0f6b5c;
+    border-radius: 0.4rem;
+    background: #0f6b5c;
+    color: #ffffff;
+    font: inherit;
+    cursor: pointer;
+}
+
+#erreur {
+    color: #b00020;
+}
+
+#filtres {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+}
+
+#filtres button {
+    background: #ffffff;
+    color: #0f6b5c;
+}
+
+#filtres button.actif {
+    background: #0f6b5c;
+    color: #ffffff;
+}
+
+#liste {
+    padding: 0;
+    list-style: none;
+}
+
+#liste li {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.6rem;
+    padding: 0.6rem 0;
+    border-bottom: 1px solid #d5e5e1;
+}
+
+#liste span {
+    flex: 1;
+    min-width: 8rem;
+    overflow-wrap: anywhere;
+}
+
+#liste li.terminee span {
+    color: #5f6f6c;
+    text-decoration: line-through;
+}
+
+footer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.5rem;
+}

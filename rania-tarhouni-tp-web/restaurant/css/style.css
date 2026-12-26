@@ -1,0 +1,206 @@
+:root {
+    --fond: #fdf8f0;
+    --texte: #2b2118;
+    --accent: #9d2f1f;
+    --bleu: #143d59;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+}
+
+body {
+    margin: 0;
+    font-family: Georgia, serif;
+    line-height: 1.6;
+    background: var(--fond);
+    color: var(--texte);
+}
+
+/* ---------- En-tête et menu (mobile d'abord) ---------- */
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.8rem 1rem;
+    background: var(--bleu);
+}
+
+header a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.logo {
+    font-size: 1.4rem;
+    font-weight: bold;
+}
+
+#menu {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+}
+
+#menu.ouvert {
+    display: flex;
+}
+
+#menu a {
+    padding: 0.6rem 0;
+}
+
+button,
+.bouton {
+    padding: 0.6rem 1.2rem;
+    border: 2px solid var(--accent);
+    border-radius: 2rem;
+    background: var(--accent);
+    color: #ffffff;
+    font: inherit;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+/* ---------- Sections ---------- */
+section {
+    max-width: 65rem;
+    margin: 0 auto;
+    padding: 2.5rem 1rem;
+    text-align: center;
+}
+
+#accueil {
+    max-width: none;
+    padding-top: 17rem;
+    padding-bottom: 2rem;
+    /* Voile sombre en bas seulement : l'enseigne reste visible, le texte reste lisible */
+    background:
+        linear-gradient(transparent 35%, rgba(0, 0, 0, 0.75) 65%),
+        url("../images/resto.jpg") center / cover;
+    color: #ffffff;
+}
+
+h1 {
+    font-size: 2.2rem;
+    line-height: 1.2;
+}
+
+#filtres {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5rem;
+    margin-bottom: 1.5rem;
+}
+
+#filtres button {
+    background: transparent;
+    color: var(--accent);
+}
+
+#filtres button.actif {
+    background: var(--accent);
+    color: #ffffff;
+}
+
+/* ---------- Cartes des plats ---------- */
+#grille {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+    gap: 1.2rem;
+}
+
+article {
+    padding-bottom: 0.8rem;
+    border-radius: 0.8rem;
+    background: #ffffff;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+article:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.18);
+}
+
+article img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 5 / 3;
+    object-fit: cover;
+}
+
+article h3,
+article p {
+    margin: 0.5rem 1rem;
+}
+
+.prix {
+    color: var(--accent);
+    font-weight: bold;
+}
+
+/* ---------- Formulaire et pied de page ---------- */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    max-width: 28rem;
+    margin: 0 auto;
+    text-align: left;
+}
+
+input {
+    padding: 0.6rem;
+    border: 1px solid #8a7a6a;
+    border-radius: 0.4rem;
+    font: inherit;
+}
+
+#retour.erreur {
+    color: #b00020;
+}
+
+#retour.succes {
+    color: #1d6b35;
+}
+
+footer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    background: var(--bleu);
+    color: #ffffff;
+    text-align: center;
+}
+
+footer section {
+    margin: 0;
+    padding: 1.5rem 2rem;
+}
+
+/* ---------- Grand écran : barre horizontale ---------- */
+@media (min-width: 48rem) {
+    #btn-menu {
+        display: none;
+    }
+
+    #menu {
+        display: flex;
+        flex-direction: row;
+        gap: 1.5rem;
+        width: auto;
+    }
+}
